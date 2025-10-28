@@ -1,0 +1,46 @@
+JOHN SMITH
+Senior Full Stack Developer
+Email: john.smith@email.com | Phone: (555) 123-4567 | LinkedIn: linkedin.com/in/johnsmith
+
+SUMMARY
+Experienced Full Stack Developer with 6+ years building scalable web applications. Proficient in React, Node.js, and cloud technologies. Strong problem-solving skills and passion for clean code.
+
+TECHNICAL SKILLS
+Frontend: React, TypeScript, Redux, Tailwind CSS, Next.js
+Backend: Node.js, Express, Python, FastAPI, RESTful APIs
+Database: PostgreSQL, MongoDB, Redis
+Cloud: AWS (EC2, S3, Lambda), Docker, Kubernetes
+Tools: Git, CI/CD, Jest, Webpack
+
+PROFESSIONAL EXPERIENCE
+
+Senior Full Stack Developer | TechStartup Inc. | 2021 - Present
+- Led development of microservices architecture serving 1M+ users
+- Implemented CI/CD pipeline reducing deployment time by 70%
+- Mentored team of 4 junior developers
+- Technologies: React, Node.js, PostgreSQL, AWS, Docker
+
+Full Stack Developer | Digital Agency | 2019 - 2021
+- Built 15+ client websites and web applications
+- Optimized application performance improving load time by 50%
+- Collaborated with design team on UX improvements
+- Technologies: React, Node.js, MongoDB, Express
+
+Junior Developer | Software Company | 2018 - 2019
+- Developed features for enterprise SaaS platform
+- Fixed bugs and wrote unit tests
+- Participated in code reviews
+- Technologies: JavaScript, Python, MySQL
+
+EDUCATION
+Bachelor of Science in Computer Science
+State University | 2014 - 2018
+GPA: 3.7/4.0
+
+CERTIFICATIONS
+- AWS Certified Developer Associate
+- MongoDB Certified Developer
+
+PROJECTS
+E-commerce Platform: Built full-stack marketplace with payment integration
+Real-time Chat App: WebSocket-based messaging system
